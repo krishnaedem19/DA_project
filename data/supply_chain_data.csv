@@ -1,0 +1,61 @@
+Order ID,Order Date,Days for shipping (real),Days for shipment (scheduled),Order Item Quantity,Order Item Discount,Product Price,Order Region,Order State,Order City,Category Name,Department Name,Shipping Mode
+IN-10001,2023-01-02,5,4,3,0.10,7500.00,North,Delhi,New Delhi,Electronics,Technology,Standard Class
+IN-10002,2023-01-04,3,3,2,0.00,1200.00,West,Maharashtra,Mumbai,Office Supplies,Office Supplies,First Class
+IN-10003,2023-01-07,6,5,5,0.15,25000.00,South,Karnataka,Bengaluru,Furniture,Furniture,Standard Class
+IN-10004,2023-01-11,4,4,1,0.05,500.00,East,West Bengal,Kolkata,Office Supplies,Office Supplies,Second Class
+IN-10005,2023-01-15,8,6,6,0.20,45000.00,North,Uttar Pradesh,Noida,Electronics,Technology,Standard Class
+IN-10006,2023-01-20,2,2,1,0.00,600.00,South,Tamil Nadu,Chennai,Office Supplies,Office Supplies,First Class
+IN-10007,2023-01-25,7,5,3,0.10,15500.00,West,Gujarat,Ahmedabad,Furniture,Furniture,Standard Class
+IN-10008,2023-02-01,5,4,2,0.00,3500.00,North,Delhi,New Delhi,Electronics,Technology,Second Class
+IN-10009,2023-02-06,4,4,2,0.05,2000.00,East,Odisha,Bhubaneswar,Office Supplies,Office Supplies,First Class
+IN-10010,2023-02-10,9,7,4,0.25,32000.00,South,Kerala,Kochi,Furniture,Furniture,Standard Class
+IN-10011,2023-02-15,3,3,1,0.00,1500.00,West,Rajasthan,Jaipur,Office Supplies,Office Supplies,Second Class
+IN-10012,2023-02-19,8,6,5,0.30,40000.00,North,Punjab,Chandigarh,Electronics,Technology,Standard Class
+IN-10013,2023-02-24,6,5,2,0.10,9000.00,South,Telangana,Hyderabad,Furniture,Furniture,Standard Class
+IN-10014,2023-02-28,5,4,3,0.10,3500.00,East,Bihar,Patna,Office Supplies,Office Supplies,First Class
+IN-10015,2023-03-05,4,4,2,0.05,2500.00,West,Maharashtra,Pune,Electronics,Technology,Second Class
+IN-10016,2023-03-10,7,6,4,0.20,23000.00,South,Andhra Pradesh,Vijayawada,Furniture,Furniture,Standard Class
+IN-10017,2023-03-14,2,2,1,0.00,700.00,North,Delhi,New Delhi,Office Supplies,Office Supplies,First Class
+IN-10018,2023-03-18,8,6,5,0.15,27000.00,West,Maharashtra,Mumbai,Electronics,Technology,Standard Class
+IN-10019,2023-03-22,3,3,1,0.00,800.00,East,Assam,Guwahati,Office Supplies,Office Supplies,Second Class
+IN-10020,2023-03-26,6,5,3,0.10,12500.00,South,Karnataka,Bengaluru,Furniture,Furniture,Standard Class
+IN-10021,2023-04-01,4,4,2,0.05,2700.00,North,Uttar Pradesh,Lucknow,Electronics,Technology,First Class
+IN-10022,2023-04-05,3,3,1,0.00,950.00,West,Gujarat,Surat,Office Supplies,Office Supplies,Second Class
+IN-10023,2023-04-10,5,3,4,0.20,35000.00,South,Tamil Nadu,Chennai,Furniture,Furniture,Standard Class
+IN-10024,2023-04-14,2,2,2,0.00,1200.00,East,West Bengal,Kolkata,Office Supplies,Office Supplies,First Class
+IN-10025,2023-04-18,9,7,6,0.25,42000.00,North,Delhi,New Delhi,Electronics,Technology,Standard Class
+IN-10026,2023-04-22,4,4,1,0.05,650.00,West,Maharashtra,Nagpur,Office Supplies,Office Supplies,Second Class
+IN-10027,2023-04-26,6,5,3,0.15,14500.00,South,Kerala,Thiruvananthapuram,Furniture,Furniture,Standard Class
+IN-10028,2023-04-30,3,3,1,0.00,950.00,East,Odisha,Cuttack,Office Supplies,Office Supplies,First Class
+IN-10029,2023-05-03,7,6,4,0.20,19500.00,West,Rajasthan,Udaipur,Electronics,Technology,Standard Class
+IN-10030,2023-05-07,2,2,1,0.00,550.00,North,Haryana,Gurgaon,Office Supplies,Office Supplies,First Class
+IN-10031,2023-05-10,6,5,2,0.10,8500.00,South,Tamil Nadu,Chennai,Furniture,Furniture,Standard Class
+IN-10032,2023-05-12,4,4,1,0.00,950.00,East,Bihar,Patna,Office Supplies,Office Supplies,First Class
+IN-10033,2023-05-14,7,6,3,0.15,18000.00,West,Rajasthan,Udaipur,Electronics,Technology,Second Class
+IN-10034,2023-05-16,3,3,2,0.05,1200.00,North,Delhi,New Delhi,Office Supplies,Office Supplies,First Class
+IN-10035,2023-05-18,8,6,5,0.20,27000.00,South,Karnataka,Bengaluru,Furniture,Furniture,Standard Class
+IN-10036,2023-05-20,2,2,1,0.00,600.00,East,West Bengal,Kolkata,Office Supplies,Office Supplies,Second Class
+IN-10037,2023-05-22,5,4,3,0.10,15500.00,West,Maharashtra,Mumbai,Electronics,Technology,Standard Class
+IN-10038,2023-05-24,4,4,2,0.00,3500.00,North,Uttar Pradesh,Noida,Electronics,Technology,First Class
+IN-10039,2023-05-26,6,5,4,0.25,32000.00,South,Kerala,Kochi,Furniture,Furniture,Standard Class
+IN-10040,2023-05-28,3,3,1,0.00,1500.00,East,Odisha,Bhubaneswar,Office Supplies,Office Supplies,First Class
+IN-10041,2023-06-19,7,6,3,0.10,9000.00,West,Gujarat,Ahmedabad,Furniture,Furniture,Second Class
+IN-10042,2023-06-21,5,4,2,0.05,2500.00,North,Punjab,Chandigarh,Electronics,Technology,Standard Class
+IN-10043,2023-06-23,4,4,1,0.00,950.00,South,Telangana,Hyderabad,Office Supplies,Office Supplies,First Class
+IN-10044,2023-06-25,6,5,3,0.15,14500.00,East,Bihar,Patna,Furniture,Furniture,Standard Class
+IN-10045,2023-06-27,3,3,1,0.00,800.00,West,Rajasthan,Jaipur,Office Supplies,Office Supplies,Second Class
+IN-10046,2023-06-29,8,6,5,0.20,27000.00,North,Delhi,New Delhi,Electronics,Technology,Standard Class
+IN-10047,2023-07-01,2,2,1,0.00,550.00,South,Tamil Nadu,Chennai,Office Supplies,Office Supplies,First Class
+IN-10048,2023-07-03,5,4,2,0.10,12500.00,East,Odisha,Cuttack,Furniture,Furniture,Standard Class
+IN-10049,2023-07-05,4,4,2,0.05,2700.00,West,Maharashtra,Pune,Electronics,Technology,Second Class
+IN-10050,2023-07-07,6,5,3,0.15,14500.00,North,Haryana,Gurgaon,Furniture,Furniture,Standard Class
+IN-10051,2023-07-09,3,3,1,0.00,950.00,South,Karnataka,Bengaluru,Office Supplies,Office Supplies,First Class
+IN-10052,2023-07-11,7,6,4,0.20,19500.00,East,West Bengal,Kolkata,Furniture,Furniture,Standard Class
+IN-10053,2023-07-13,2,2,1,0.00,600.00,West,Gujarat,Surat,Office Supplies,Office Supplies,Second Class
+IN-10054,2023-07-15,5,4,3,0.10,15500.00,North,Uttar Pradesh,Lucknow,Electronics,Technology,First Class
+IN-10055,2023-07-17,4,4,2,0.00,3500.00,South,Kerala,Kochi,Electronics,Technology,Standard Class
+IN-10056,2023-07-19,6,5,4,0.25,32000.00,East,Odisha,Bhubaneswar,Furniture,Furniture,Standard Class
+IN-10057,2023-07-21,3,3,1,0.00,1500.00,West,Maharashtra,Mumbai,Office Supplies,Office Supplies,First Class
+IN-10058,2023-07-23,7,6,3,0.10,9000.00,North,Delhi,New Delhi,Furniture,Furniture,Second Class
+IN-10059,2023-07-25,5,4,2,0.05,2500.00,South,Tamil Nadu,Chennai,Electronics,Technology,Standard Class
+IN-10060,2023-07-27,4,4,1,0.00,950.00,East,Bihar,Patna,Office Supplies,Office Supplies,First Class
